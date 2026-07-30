@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  background: #f7f7f8;
+  color: #1a1a1a;
+}
+button {
+  cursor: pointer;
+  background: #0a2e5c;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+button:hover {
+  background: #16407c;
+}
